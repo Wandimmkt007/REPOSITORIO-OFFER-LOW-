@@ -1,0 +1,54 @@
+PACOTE PRONTO PARA O VERCEL
+============================
+
+IMPORTANTE
+----------
+Descompacte o ZIP antes de publicar. Não mova nem renomeie a pasta "orixas".
+
+ESTRUTURA CORRETA
+-----------------
+Todos estes itens devem ficar na raiz do projeto:
+
+vercel-upload-mapa-orixas/
+|-- index.html
+|-- favicon.ico
+|-- vercel.json
+|-- COMO-PUBLICAR-NO-VERCEL.txt
+`-- orixas/
+    |-- index.html
+    |-- favicon.ico
+    |-- robots.txt
+    |-- placeholder.svg
+    `-- assets/
+        `-- todos os arquivos .js, .css, .webp e .jpg
+
+OPÇÃO 1: PUBLICAR PELO TERMINAL
+-------------------------------
+1. Instale o Node.js, caso ainda não tenha.
+2. Abra o terminal dentro da pasta "vercel-upload-mapa-orixas".
+3. Execute: npx vercel login
+4. Autorize sua conta do Vercel.
+5. Execute: npx vercel --prod
+6. Quando o Vercel fizer perguntas, aceite os valores padrão.
+
+OPÇÃO 2: PUBLICAR PELO GITHUB + VERCEL
+--------------------------------------
+1. Crie um repositório vazio no GitHub.
+2. Envie o CONTEÚDO da pasta descompactada para a raiz do repositório.
+3. No Vercel, clique em "Add New" e depois em "Project".
+4. Importe o repositório do GitHub.
+5. Em "Framework Preset", escolha "Other".
+6. Deixe "Root Directory" como ./
+7. Deixe "Build Command" vazio.
+8. Deixe "Output Directory" vazio.
+9. Clique em "Deploy".
+
+O QUE CADA ITEM FAZ
+-------------------
+- index.html: abre a página de vendas no endereço principal do domínio.
+- favicon.ico: ícone mostrado na aba do navegador.
+- vercel.json: configura cache otimizado para os arquivos da página.
+- orixas/index.html: HTML compilado da página de vendas.
+- orixas/assets/: imagens, estilos e scripts necessários para a página funcionar.
+
+Os pixels e scripts da UTMify já estão incluídos no HTML.
